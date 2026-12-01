@@ -24,9 +24,18 @@ The redirection rules are managed at <https://github.com/w3c/ns>.
 
 ## Stable resources:
 
+### Core
+
 * [TD v1](td/v1/README.md)
 * [TD v1.1](td/v1.1/README.md)
+
+### Discovery
+
 * [Discovery v1](discovery/v1/README.md)
+
+### Bindings
+
+* [Modbus](bindings/modbus/README.md)
 
 ## Unstable resources:
 
